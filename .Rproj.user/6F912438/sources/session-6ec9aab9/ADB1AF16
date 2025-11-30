@@ -1,0 +1,28 @@
+{
+    "id": "ADB1AF16",
+    "path": null,
+    "project_path": null,
+    "type": "object_explorer",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1764407570848.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "id": "f2d73bf8ed2d4f3dbfc2e275212db90a",
+        "name": "gse",
+        "title": "gse",
+        "language": "R",
+        "source_window_id": "",
+        "Source": "Source"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 7307491043415436322,
+    "encoding": "",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1764407570848,
+    "read_only": false,
+    "read_only_alternatives": []
+}

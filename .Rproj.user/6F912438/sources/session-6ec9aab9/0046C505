@@ -1,0 +1,27 @@
+{
+    "id": "0046C505",
+    "path": "C:/Users/34612/Desktop/GitHub/rna-seq_ex2_macrophage/scripts/01_qc_macrophage.R",
+    "project_path": "scripts/01_qc_macrophage.R",
+    "type": "r_source",
+    "hash": "73576574",
+    "contents": "",
+    "dirty": false,
+    "created": 1764407008688.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "137,0",
+        "scrollLine": "112"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1764409865,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1764409865817,
+    "read_only": false,
+    "read_only_alternatives": []
+}
